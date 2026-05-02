@@ -1,0 +1,420 @@
+<!-- ================= HEADER ================= -->
+<header>
+    <h1>The Amazing Spider-Man 2</h1>
+
+    <p>
+        <strong>
+            The price of being a hero... is everything.
+            <br>
+            <span class="gwen-line">I CAN’T MOVE ON, BABYDOLL.</span>
+        </strong>
+    </p>
+</header>
+
+<!-- ================= NAVIGATION ================= -->
+
+<nav>
+    <a href="#synopsis">Synopsis</a>
+    <a href="#info">Info</a>
+    <a href="#cast">Cast</a>
+    <a href="#stills">Stills</a>
+    <a href="#trailer">Trailer</a>
+    <a href="#faq">FAQ</a>
+    <a href="#review">Rate</a>
+</nav>
+
+<!-- ================= SYNOPSIS ================= -->
+<section id="synopsis">
+    <h2>Synopsis</h2>
+
+    <p>
+        Peter Parker struggles to balance his life as Spider-Man while protecting New York City
+        from powerful enemies like Electro and Green Goblin.
+        As his relationship with Gwen Stacy deepens, Peter learns that being a hero
+        comes with painful sacrifice and heartbreaking loss.
+    </p>
+
+    <blockquote>
+        "The price of being a hero... is everything."
+    </blockquote>
+</section>
+
+<!-- ================= MOVIE INFO ================= -->
+<section id="info">
+    <h2>Movie Info</h2>
+
+    <table border="1" cellpadding="12" cellspacing="0">
+        <tr>
+            <th>Director</th>
+            <th>Release Year</th>
+            <th>Genre</th>
+            <th>IMDb Rating</th>
+        </tr>
+
+        <tr>
+            <td>Marc Webb</td>
+            <td>2014</td>
+            <td>Action / Adventure / Sci-Fi</td>
+            <td>6.6/10</td>
+        </tr>
+    </table>
+</section>
+
+<!-- ================= CAST ================= -->
+<section id="cast">
+    <h2>Cast</h2>
+
+    <ul>
+        <li>Andrew Garfield as Peter Parker / Spider-Man</li>
+        <li>Emma Stone as Gwen Stacy</li>
+        <li>Jamie Foxx as Electro</li>
+        <li>Dane DeHaan as Harry Osborn / Green Goblin</li>
+        <li>Sally Field as Aunt May</li>
+    </ul>
+
+    <h3>Top Emotional Moments</h3>
+
+    <ol>
+        <li>Peter and Gwen’s relationship struggles</li>
+        <li>Electro’s rise and Times Square battle</li>
+        <li>Gwen Stacy’s tragic death</li>
+    </ol>
+</section>
+</nav>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero">
+
+    <!-- Animated Spider-Man -->
+    <img src="images/download (1).jfif"
+         alt="Spider-Man swinging"
+         class="spiderman-animation">
+
+    <div class="hero-overlay">
+        <h2>The Amazing Spider-Man 2</h2>
+        <p>Love. Loss. Sacrifice.</p>
+
+        <a href="#trailer" class="watch-btn">
+            Watch Gwen’s Final Scene
+        </a>
+    </div>
+</section>
+
+<!-- ================= STILLS SECTION ================= -->
+<section id="stills">
+    <h2>Posters & Emotional Stills</h2>
+
+    <!-- Image 1 -->
+    <figure>
+        <img src="images/download (2).jfif"
+             alt="Gwen Stacy falling">
+        <figcaption>Gwen Stacy’s tragic final fall</figcaption>
+    </figure>
+
+    <!-- Image 2 -->
+    <figure>
+        <img src="images/download (3).jfif"
+             alt="Peter mourning Gwen">
+        <figcaption>Peter Parker after losing Gwen</figcaption>
+    </figure>
+
+    <!-- Image 3 -->
+    <figure>
+        <img src="images/download (4).jfif"
+             alt="Spider-Man action scene">
+        <figcaption>Spider-Man protecting New York</figcaption>
+    </figure>
+</section>
+
+<!-- ================= TRAILER SECTION ================= -->
+<section id="trailer">
+    <h2>Gwen Stacy’s Final Scene</h2>
+
+    <!-- Local Video -->
+    <video id="movieVideo" controls poster="images/gwen-poster.jpg" width="900">
+        <source src="media/Video Project 1.mp4">
+    </video>
+
+    <!-- Soundtrack -->
+     <h3>Soundtrack</h3>
+    <audio id="bgMusic" controls>
+        <source src="media/gwen-theme.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- YouTube Video -->
+    <iframe width="900"
+            height="500"
+            src="https://www.youtube.com/embed/rk-dF1lIbIg"
+            title="Gwen Stacy Death Scene"
+            allowfullscreen>
+    </iframe>
+</section>
+<!-- ================= FAQ ================= -->
+<section id="faq">
+    <h2>FAQ</h2>
+
+    <details>
+        <summary>Is there a sequel?</summary>
+        <p>No, this movie was rebooted later.</p>
+    </details>
+
+    <details>
+        <summary>What happens to Gwen?</summary>
+        <p>She dies in the movie.</p>
+    </details>
+</section>
+
+<!-- ================= REVIEW ================= -->
+<section id="review">
+    <h2>Rate This Movie</h2>
+
+    <form>
+        <label>Name:</label>
+        <input type="text" required>
+
+        <label>Email:</label>
+        <input type="email" required>
+
+        <label>Rating:</label>
+        <input type="range" min="1" max="5">
+
+        <label>Your Review:</label>
+        <textarea></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</section>
+<!-- ================= CSS ================= -->
+<style>
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #000000, #0b0f1a);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 35px;
+    background: rgba(0, 0, 0, 0.95);
+    border-bottom: 2px solid #e50914;
+}
+
+header h1 {
+    font-size: 55px;
+    color: #e50914;
+    text-shadow: 0 0 20px red;
+}
+
+header p {
+    font-size: 22px;
+    line-height: 1.8;
+}
+
+.gwen-line {
+    color: #00aaff;
+    font-size: 22px;
+    text-shadow: 0 0 15px #00aaff;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 18px;
+    background: rgba(15,15,15,0.95);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid red;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e50914;
+    text-shadow: 0 0 10px red;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url("images/gwen-background.jpg") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    animation: heroZoom 12s infinite alternate;
+}
+
+.hero-overlay {
+    background: rgba(0,0,0,0.65);
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 30px rgba(229,9,20,0.4);
+}
+
+.hero-overlay h2 {
+    font-size: 70px;
+    color: white;
+    text-shadow: 0 0 25px #00aaff;
+}
+
+.hero-overlay p {
+    font-size: 24px;
+    color: #ddd;
+}
+
+.watch-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 16px 35px;
+    background: #e50914;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-size: 20px;
+}
+
+.watch-btn:hover {
+    background: #00aaff;
+    box-shadow: 0 0 25px #00aaff;
+}
+
+/* Spider-Man Animation */
+.spiderman-animation {
+    position: absolute;
+    top: 50px;
+    left: -250px;
+    width: 250px;
+    animation: swingAcross 9s linear infinite;
+}
+
+@keyframes swingAcross {
+    0% {
+        left: -250px;
+        top: 30px;
+        transform: rotate(-20deg);
+    }
+
+    50% {
+        left: 50%;
+        top: 180px;
+        transform: rotate(15deg);
+    }
+
+    100% {
+        left: 110%;
+        top: 40px;
+        transform: rotate(-20deg);
+    }
+}
+
+@keyframes heroZoom {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.07);
+    }
+}
+
+/* SECTIONS */
+section {
+    padding: 70px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+h2 {
+    color: #00aaff;
+    border-bottom: 2px solid #e50914;
+    padding-bottom: 12px;
+    font-size: 40px;
+}
+
+/* IMAGES */
+figure {
+    display: inline-block;
+    margin: 20px;
+    text-align: center;
+}
+
+figure img {
+    width: 320px;
+    height: 190px;
+    border-radius: 12px;
+    border: 2px solid red;
+    transition: 0.4s;
+}
+
+figure img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 30px #00aaff;
+}
+
+figcaption {
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+/* MEDIA */
+video,
+iframe,
+audio {
+    display: block;
+    margin: 25px auto;
+    max-width: 100%;
+    border-radius: 12px;
+    border: 2px solid #e50914;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: black;
+    margin-top: 50px;
+}
+
+</style>
+<script>
+const video = document.getElementById("movieVideo");
+const audio = document.getElementById("bgMusic");
+
+video.addEventListener("play", () => {
+    audio.currentTime = video.currentTime;
+    audio.play();
+});
+
+video.addEventListener("pause", () => {
+    audio.pause();
+});
+
+video.addEventListener("seeking", () => {
+    audio.currentTime = video.currentTime;
+});
+</script>
+
+</body>
+</html>
